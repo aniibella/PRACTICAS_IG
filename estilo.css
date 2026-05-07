@@ -1,0 +1,12 @@
+body {background-color: darkred;}
+.pink {
+    color: pink;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+.orangered { background-color: orangered;}
+p {
+    color: cornflowerblue;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    /*fijarme como era el tema de las fuentes*/
+}
